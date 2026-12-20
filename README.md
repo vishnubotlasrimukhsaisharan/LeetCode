@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0496-next-greater-element-i](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0503-next-greater-element-ii) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -187,4 +189,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
