@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0207-course-schedule](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0210-course-schedule-ii) |
 ## Binary Tree
 |  |
@@ -229,13 +230,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0210-course-schedule-ii) |
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0210-course-schedule-ii) |
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0210-course-schedule-ii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
