@@ -10,31 +10,24 @@ class Solution {
             g.get(u).add(v);
             in[v]++;
         }
-
-        Queue<Integer> q = new LinkedList<>();
-        Set<Integer> vis = new HashSet<>();
+        Set<Integer> vis  = new HashSet<>();
+        Set<Integer> inRec = new HashSet<>();
         for(int i=0;i<nv;i++){
-            if(in[i]==0){
-                q.add(i);
-                vis.add(i);
+            if(!vis.contains(i)&&dfs(g,i,vis,inRec)){
+                return false;
             }
         }
-       
-     
-        int c=0;
-        while(!q.isEmpty()){
-            int fr = q.remove();
-            c++;
-           
-            for(int v:g.get(fr)){
-                if(!vis.contains(v)){
-                    in[v]--;
-                    if(in[v]==0) q.add(v);
-                }
-            }
+        return true;
+    }
+    static boolean dfs(Map<Integer,List<Integer>> g,int i,Set<Integer> vis,Set<Integer> inRec){
+        if(inRec.contains(i)) return true;
+        if(vis.contains(i)) return false;
+        vis.add(i);
+        inRec.add(i);
+        for(int v:g.get(i)){
+            if(dfs(g,v,vis,inRec)) return true;
         }
-        if(c==nv) return true;
+        inRec.remove(i);
         return false;
-
     }
     }
