@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0204-count-primes) |
 | [0239-sliding-window-maximum](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0239-sliding-window-maximum) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0516-longest-palindromic-subsequence](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/vishnubotlasrimukhsaisharan/LeetCode/tree/master/1143-longest-common-subsequence) |
